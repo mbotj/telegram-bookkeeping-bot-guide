@@ -20,6 +20,12 @@
 
 [查看首次配置和排查步骤](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/guides/telegram-bookkeeping-bot.md)
 
+## 记账机器人群账对不上，怎样缩小范围？
+
+把两边的查询区间和群统一，再按收入、支出分别核对。比如应收 100、支出 30，净额应为 70。若账单显示 130，先检查支出是否被记成收入，别直接补记差额。
+
+[按日期和姓名查账](https://krgbot.com/bots/bookkeeping/guide#query-ledger) · [核对原单后更正](https://krgbot.com/bots/bookkeeping/guide#ledger-adjustment)
+
 ## 功能介绍
 
 - 收入、支出、姓名和备注记账，支持计算后记账。
