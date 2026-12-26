@@ -26,6 +26,8 @@
 
 [按日期和姓名查账](https://krgbot.com/bots/bookkeeping/guide#query-ledger) · [核对原单后更正](https://krgbot.com/bots/bookkeeping/guide#ledger-adjustment)
 
+[复制记账机器人群账对账表](checklist.md)
+
 ## 功能介绍
 
 - 收入、支出、姓名和备注记账，支持计算后记账。
