@@ -1,10 +1,16 @@
-# Telegram 记账机器人 · 操作指南
+# Telegram 记账机器人 · 群收支、备注查询与对账指令
 
 **简体中文** · [English](languages/en.md) · [العربية](languages/ar.md) · [Español](languages/es.md) · [Français](languages/fr.md) · [हिन्दी](languages/hi.md) · [Bahasa Indonesia](languages/id.md) · [日本語](languages/ja.md) · [한국어](languages/ko.md) · [Português](languages/pt.md) · [Русский](languages/ru.md) · [ไทย](languages/th.md) · [Türkçe](languages/tr.md) · [Tiếng Việt](languages/vi.md) · [繁體中文（香港）](languages/zh-HK.md) · [繁體中文（台灣）](languages/zh-TW.md)
 
 在群内记录收入、支出和姓名账单，通过独立网页后台查询账本、管理权限与机器人设置。
 
 [产品官网](https://krgbot.com/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
+
+## 群里记过一笔，查账时却找不到
+
+1. 先在原群发送 `/help` 核对当前口令。群管理员可能改过默认指令。
+2. 如果沿用默认口令，用 `查账3` 查最近三天，再用 `查账/张三` 查姓名或备注。核对原记录的时间、金额和收支方向。
+3. 如果在网页操作，打开同一个群的账本核对结果。网页不会额外发送群消息，先确认记录是否存在，再决定是否补录。
 
 ## 如何用两条记录检查账本？
 
