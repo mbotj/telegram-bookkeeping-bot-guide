@@ -4,7 +4,7 @@
 
 그룹 소득과 비용을 이름으로 기록합니다. 전용 대시보드에서 레지스트리를 보고 권한 및 봇 설정을 관리합니다.
 
-[제품 페이지](https://krgbot.com/intl/ko/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_ko) · [@KRGBOT](https://t.me/KRGBOT) · [전체 봇](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ko.md)
+[제품 페이지](https://krgbot.com/intl/ko/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_ko) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [전체 봇](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ko.md)
 
 ## 주요 기능
 

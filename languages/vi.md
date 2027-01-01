@@ -4,7 +4,7 @@
 
 Ghi nhận thu nhập và chi phí theo tên. Xem sổ sách và quản lý quyền truy cập và cài đặt bot trong một bảng điều khiển dành riêng.
 
-[Trang sản phẩm](https://krgbot.com/intl/vi/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_vi) · [@KRGBOT](https://t.me/KRGBOT) · [Tất cả bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/vi.md)
+[Trang sản phẩm](https://krgbot.com/intl/vi/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_vi) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tất cả bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/vi.md)
 
 ## Tính năng
 

@@ -4,7 +4,7 @@
 
 ทำบันทึกรายรับและค่าใช้จ่ายของกลุ่ม ตามชื่อ แสดงบันทึกและจัดการสิทธิ์และตั้งค่าของบอตในแดชบอร์ดที่มอบหมาย
 
-[หน้าผลิตภัณฑ์](https://krgbot.com/intl/th/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_th) · [@KRGBOT](https://t.me/KRGBOT) · [บอตทั้งหมด](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/th.md)
+[หน้าผลิตภัณฑ์](https://krgbot.com/intl/th/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_th) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [บอตทั้งหมด](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/th.md)
 
 ## ฟีเจอร์
 

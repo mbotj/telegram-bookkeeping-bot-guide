@@ -4,7 +4,7 @@
 
 在群内记录收入、支出和姓名账单，通过独立网页后台查询账本、管理权限与机器人设置。
 
-[产品官网](https://krgbot.com/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
+[产品官网](https://krgbot.com/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_zh-CN) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
 
 **两笔收支怎么核对？** [在线查看按日期与姓名查询账本](https://krgbot.com/bots/bookkeeping/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_field_guide&utm_content=bookkeeping#query-ledger) · [下载速查手册，见第 6 页](https://github.com/mbotj/krgbot-telegram-bot-guides/releases/download/quickstart-zh-v1.0/KRG-BOT-Telegram-Quickstart-ZH.pdf)
 

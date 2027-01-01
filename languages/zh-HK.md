@@ -4,7 +4,7 @@
 
 在群內記錄收入、支出和姓名賬單，通過獨立網頁後台查詢賬本、管理權限與機械人設置。
 
-[產品網頁](https://krgbot.com/intl/zh-HK/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_zh-HK) · [@KRGBOT](https://t.me/KRGBOT) · [機械人總目錄](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-HK.md)
+[產品網頁](https://krgbot.com/intl/zh-HK/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_zh-HK) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [機械人總目錄](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-HK.md)
 
 ## 功能介紹
 

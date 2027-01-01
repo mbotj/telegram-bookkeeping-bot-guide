@@ -4,7 +4,7 @@
 
 Enregistrez les revenus et les dépenses du groupe par nom. Affichez les registres et gérez les autorisations et les paramètres des bots dans un tableau de bord dédié.
 
-[Page du produit](https://krgbot.com/intl/fr/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_fr) · [@KRGBOT](https://t.me/KRGBOT) · [Tous les bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/fr.md)
+[Page du produit](https://krgbot.com/intl/fr/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_fr) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tous les bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/fr.md)
 
 ## Fonctionnalités
 

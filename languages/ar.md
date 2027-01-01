@@ -4,7 +4,7 @@
 
 تسجيل إيرادات ونفقات المجموعة حسب الاسم. انظر دفاتر الأستاذ وإدارة الإذن وإعدادات البوت في لوحة متابعة مخصصة.
 
-[صفحة المنتج](https://krgbot.com/intl/ar/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_ar) · [@KRGBOT](https://t.me/KRGBOT) · [جميع البوتات](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ar.md)
+[صفحة المنتج](https://krgbot.com/intl/ar/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_ar) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [جميع البوتات](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ar.md)
 
 ## الميزات
 

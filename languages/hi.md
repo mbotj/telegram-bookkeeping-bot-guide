@@ -4,7 +4,7 @@
 
 नाम द्वारा समूह आय और खर्च रिकॉर्ड करें. एक समर्पित डैशबोर्ड में खाता बही देखें और अनुमतियों और बॉट सेटिंग्स का प्रबंधन करें.
 
-[उत्पाद पृष्ठ](https://krgbot.com/intl/hi/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_hi) · [@KRGBOT](https://t.me/KRGBOT) · [सभी बॉट](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/hi.md)
+[उत्पाद पृष्ठ](https://krgbot.com/intl/hi/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=bookkeeping_hi) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [सभी बॉट](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/hi.md)
 
 ## सुविधाएँ
 
